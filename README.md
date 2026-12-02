@@ -1,10 +1,10 @@
-# Brandable One-Word Domains (~226,000)
+# Brandable One-Word Domains (~243,000)
 
 **Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_brandable_oneword_domains&utm_content=top_home).
 
 1,000 real brandable one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/brandable) holds ~226,000 names today; the file is a sample of it, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/brandable) holds ~243,000 names today; the file is a sample of it, in the list's own neutral order, not a ranking.
 
 Live page: [unique.domains/domains/brandable](https://unique.domains/domains/brandable?utm_source=github&utm_medium=referral&utm_campaign=repo_brandable_oneword_domains&utm_content=top_page)
 
@@ -34,13 +34,13 @@ The first 20 rows of the file, in the file's order.
 | built.institute        | available | $9.99          | $32.99        | high           | medium | 5      |
 | accurate.gg            | resell    | —              | —             | high           | low    | 8      |
 | agreed.viajes          | available | $35.18         | $35.18        | high           | low    | 6      |
-| goal.insure            | available | $72.99         | $72.99        | high           | low    | 4      |
+| goal.insure            | available | $58.16         | $58.16        | high           | low    | 4      |
 | modem.attorney         | available | $62.99         | $62.99        | high           | low    | 5      |
 | microphone.protection  | available | $1,999.99      | $2,049.99     | high           | low    | 10     |
 | instant.accountant     | premium   | $517.70        | $67.48        | high           | medium | 7      |
 | spiderman.memorial     | available | $41.60         | $41.60        | high           | low    | 9      |
 | superstar.place        | available | $25.48         | $34.48        | high           | low    | 9      |
-| bicycle.locker         | premium   | $1,100         | $32.32        | high           | medium | 7      |
+| bicycle.locker         | premium   | $1,300         | $39           | high           | medium | 7      |
 | original.sucks         | available | $205.46        | $213.14       | high           | high   | 8      |
 | belt.computer          | available | $17.80         | $31.25        | high           | low    | 4      |
 | young.fishing          | premium   | $41.60         | $26.08        | high           | medium | 5      |
@@ -68,7 +68,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the ~226,000 names in the live list today.
+- The files hold 1,000 rows of the ~243,000 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 - The live count marked with a tilde is estimated from a 2 percent page sample of the catalog and rounded to three significant digits; it moves between nights. The rows in the files are real rows.
