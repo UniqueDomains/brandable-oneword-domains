@@ -1,10 +1,10 @@
-# Brandable One-Word Domains (~232,000)
+# Brandable One-Word Domains (~236,000)
 
 **Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_brandable_oneword_domains&utm_content=top_home).
 
 1,000 real brandable one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/brandable) holds ~232,000 names today; the file is a sample of it, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/brandable) holds ~236,000 names today; the file is a sample of it, in the list's own neutral order, not a ranking.
 
 Live page: [unique.domains/domains/brandable](https://unique.domains/domains/brandable?utm_source=github&utm_medium=referral&utm_campaign=repo_brandable_oneword_domains&utm_content=top_page)
 
@@ -22,34 +22,34 @@ df = pd.read_csv("https://raw.githubusercontent.com/UniqueDomains/brandable-onew
 print(df.head())
 ```
 
-Also on Kaggle, with every list: [One-Word Domains: Brandable, Short and More](https://www.kaggle.com/datasets/uniquedomains/one-word-domain-lists).
+Also on <a href="https://www.kaggle.com/datasets/uniquedomains/one-word-domain-lists"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-20BEFF?logo=kaggle&logoColor=white"></a> <a href="https://huggingface.co/datasets/UniqueDomains/oneword-domain-lists"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=black"></a>
 
 ## Sample rows
 
-The first 20 rows of the file, in the file's order.
+The first 20 names of the file in alphabetical order.
 
-| domain                 | status    | purchase_price | renewal_price | attractiveness | demand | length |
-| ---------------------- | --------- | -------------- | ------------- | -------------- | ------ | ------ |
-| transformers.vacations | available | $30.20         | $30.20        | high           | low    | 12     |
-| built.institute        | available | $9.99          | $32.99        | high           | medium | 5      |
-| accurate.gg            | resell    | —              | —             | high           | low    | 8      |
-| agreed.viajes          | available | $35.18         | $35.18        | high           | low    | 6      |
-| goal.insure            | available | $58.16         | $58.16        | high           | low    | 4      |
-| modem.attorney         | available | $62.99         | $62.99        | high           | low    | 5      |
-| microphone.protection  | available | $1,999.99      | $2,049.99     | high           | low    | 10     |
-| instant.accountant     | premium   | $517.70        | $67.48        | high           | medium | 7      |
-| spiderman.memorial     | available | $41.60         | $41.60        | high           | low    | 9      |
-| superstar.place        | available | $25.48         | $34.48        | high           | low    | 9      |
-| bicycle.locker         | premium   | $1,300         | $39           | high           | medium | 7      |
-| original.sucks         | available | $218.99        | $218.99       | high           | medium | 8      |
-| belt.computer          | available | $17.80         | $31.25        | high           | medium | 4      |
-| young.fishing          | premium   | $41.60         | $26.08        | high           | medium | 5      |
-| eight.menu             | available | $27.99         | $27.99        | high           | medium | 5      |
-| fashions.direct        | available | $17            | —             | high           | low    | 8      |
-| hardly.melbourne       | available | $42.60         | $42.60        | high           | low    | 6      |
-| careful.wtf            | available | $7.49          | $36.49        | high           | low    | 7      |
-| bizarre.homes          | available | $1.80          | $21.98        | high           | low    | 7      |
-| easiest.market         | available | $34.20         | $34.20        | high           | low    | 7      |
+| domain            | status    | purchase_price | renewal_price | demand | length |
+| ----------------- | --------- | -------------- | ------------- | ------ | ------ |
+| abide.security    | available | $1,863.20      | $2,000.18     | low    | 5      |
+| abides.sex        | available | $69.98         | $154.98       | low    | 6      |
+| abiding.realty    | available | $109.99        | $299          | low    | 7      |
+| abilities.black   | available | $27.99         | $64.99        | low    | 9      |
+| abilities.gratis  | available | $23.99         | $23.99        | low    | 9      |
+| abilities.my      | available | $3.49          | $29.99        | low    | 9      |
+| abilities.tickets | available | $359.99        | $488.88       | low    | 9      |
+| able.juegos       | available | —              | —             | medium | 4      |
+| able.observer     | premium   | $29.50         | $29.50        | medium | 4      |
+| about.dev         | premium   | $830.72        | $830.72       | low    | 5      |
+| about.juegos      | available | —              | —             | low    | 5      |
+| about.mobi        | available | —              | —             | low    | 5      |
+| above.gold        | available | $7.98          | $130.98       | medium | 5      |
+| absolute.pw       | premium   | $302.50        | $302.50       | low    | 8      |
+| absolutely.archi  | available | $14.98         | $132.98       | low    | 10     |
+| absolutely.credit | available | $8.48          | $83           | low    | 10     |
+| absolutely.promo  | available | $14.49         | $24.99        | low    | 10     |
+| absolutely.rehab  | available | $29.18         | $29.18        | low    | 10     |
+| absolutely.vana   | available | $2,070.20      | $2,070.20     | low    | 10     |
+| absolutely.wiki   | available | $2.99          | $32.49        | low    | 10     |
 
 ## What is in the data
 
@@ -68,7 +68,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the ~232,000 names in the live list today.
+- The files hold 1,000 rows of the ~236,000 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 - The live count marked with a tilde is estimated from a 2 percent page sample of the catalog and rounded to three significant digits; it moves between nights. The rows in the files are real rows.
