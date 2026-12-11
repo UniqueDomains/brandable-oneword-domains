@@ -1,10 +1,10 @@
-# Brandable One-Word Domains (~242,000)
+# Brandable One-Word Domains (~246,000)
 
 **Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_brandable_oneword_domains&utm_content=top_home).
 
 1,000 real brandable one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/brandable) holds ~242,000 names today; the file is a sample of it, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/brandable) holds ~246,000 names today; the file is a sample of it, in the list's own neutral order, not a ranking.
 
 Live page: [unique.domains/domains/brandable](https://unique.domains/domains/brandable?utm_source=github&utm_medium=referral&utm_campaign=repo_brandable_oneword_domains&utm_content=top_page)
 
@@ -31,6 +31,7 @@ The first 20 names of the file in alphabetical order.
 | domain            | status    | purchase_price | renewal_price | demand | length |
 | ----------------- | --------- | -------------- | ------------- | ------ | ------ |
 | abide.security    | available | $1,863.20      | $2,000.18     | low    | 5      |
+| abiders.exchange  | available | $12.99         | $38.99        | low    | 7      |
 | abides.sex        | available | $69.98         | $154.98       | low    | 6      |
 | abiding.realty    | available | $109.99        | $299          | low    | 7      |
 | abilities.black   | available | $27.99         | $64.99        | low    | 9      |
@@ -49,7 +50,6 @@ The first 20 names of the file in alphabetical order.
 | absolutely.promo  | available | $14.49         | $24.99        | low    | 10     |
 | absolutely.rehab  | available | $29.18         | $29.18        | low    | 10     |
 | absolutely.vana   | available | $2,070.20      | $2,070.20     | low    | 10     |
-| absolutely.wiki   | available | $2.99          | $32.49        | low    | 10     |
 
 ## What is in the data
 
@@ -68,7 +68,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the ~242,000 names in the live list today.
+- The files hold 1,000 rows of the ~246,000 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 - The live count marked with a tilde is estimated from a 2 percent page sample of the catalog and rounded to three significant digits; it moves between nights. The rows in the files are real rows.
